@@ -1,0 +1,2743 @@
+{
+  "data": {
+    "modules": [
+      {
+        "id": "BANNER_MAIN-3727157d-7631-4ca4-83be-f29b18912f85",
+        "type": "BANNER_MAIN",
+        "onClickIndicator": {
+          "eventLog": {
+            "ga4": {
+              "name": "click_button",
+              "payload": {
+                "page_id": "/main/musinsa/recommend",
+                "section_name": "main_display_big_banner",
+                "section_index": "1",
+                "index": "1",
+                "store_type": "musinsa",
+                "button_id": "all",
+                "button_name": "전체보기 버튼"
+              }
+            },
+            "amplitude": {
+              "name": "click_all_view_button",
+              "payload": {
+                "from": "screen_main_musinsa_recommend",
+                "section_name": "main_display_big_banner",
+                "section_index": "1",
+                "index": "1",
+                "gender_filter": "A",
+                "name": "배너전체보기",
+                "spc_code": "musinsa"
+              }
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "39276",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "첫 구매 한정\n20% 쿠폰"
+              },
+              "subTitle": {
+                "text": "990원부터 첫구매 인기 상품까지"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/09/23/23360a10470a4b26b58d585acfbe774a.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "첫 구매 한정\n20% 쿠폰",
+                  "index": "1",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i4380c40,R:promotedMarketingYn_true,D:promoted",
+                  "landing_url": "https://www.musinsa.com/onboarding/firstbuy?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=1",
+                  "store_type": "musinsa",
+                  "content_id": "39276",
+                  "content_name": "https://image.msscdn.net/display/images/2025/09/23/23360a10470a4b26b58d585acfbe774a.jpg",
+                  "content_type": "banner",
+                  "banner_id": "39276"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/onboarding/firstbuy?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=1",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "첫 구매 한정\n20% 쿠폰",
+                    "index": "1",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i4380c40,R:promotedMarketingYn_true,D:promoted",
+                    "landing_url": "https://www.musinsa.com/onboarding/firstbuy?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=1",
+                    "store_type": "musinsa",
+                    "content_id": "39276",
+                    "content_name": "https://image.msscdn.net/display/images/2025/09/23/23360a10470a4b26b58d585acfbe774a.jpg",
+                    "content_type": "banner",
+                    "banner_id": "39276"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "1",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "39276",
+                    "name": "첫 구매 한정\n20% 쿠폰",
+                    "url": "https://www.musinsa.com/onboarding/firstbuy?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=1",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "39276"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54076",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "급격히 추워진 날씨\n경량 패딩 모음"
+              },
+              "subTitle": {
+                "text": "무신사 스탠다드 외"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/f9a2e14189ff443f99d5b2681c81eb04.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "급격히 추워진 날씨\n경량 패딩 모음",
+                  "index": "2",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i348c11,D:promoted",
+                  "landing_url": "https://www.musinsa.com/search/goods?keyword=%EA%B2%BD%EB%9F%89%ED%8C%A8%EB%94%A9&keywordType=keyword&utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=2",
+                  "store_type": "musinsa",
+                  "content_id": "54076",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/f9a2e14189ff443f99d5b2681c81eb04.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54076"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/search/goods?keyword=%EA%B2%BD%EB%9F%89%ED%8C%A8%EB%94%A9&keywordType=keyword&utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=2",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "급격히 추워진 날씨\n경량 패딩 모음",
+                    "index": "2",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i348c11,D:promoted",
+                    "landing_url": "https://www.musinsa.com/search/goods?keyword=%EA%B2%BD%EB%9F%89%ED%8C%A8%EB%94%A9&keywordType=keyword&utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=2",
+                    "store_type": "musinsa",
+                    "content_id": "54076",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/f9a2e14189ff443f99d5b2681c81eb04.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54076"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "2",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54076",
+                    "name": "급격히 추워진 날씨\n경량 패딩 모음",
+                    "url": "https://www.musinsa.com/search/goods?keyword=%EA%B2%BD%EB%9F%89%ED%8C%A8%EB%94%A9&keywordType=keyword&utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=2",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54076"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54050",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "최대 80% 할인"
+              },
+              "subTitle": {
+                "text": "우먼즈 페스티벌"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/071d6660f9d04201955f6e0424e15a2c.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "최대 80% 할인",
+                  "index": "3",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i410c15,D:promoted",
+                  "landing_url": "https://www.musinsa.com/campaign/2025womensfestival%20/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=3",
+                  "store_type": "musinsa",
+                  "content_id": "54050",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/071d6660f9d04201955f6e0424e15a2c.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54050"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/campaign/2025womensfestival%20/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=3",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "최대 80% 할인",
+                    "index": "3",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i410c15,D:promoted",
+                    "landing_url": "https://www.musinsa.com/campaign/2025womensfestival%20/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=3",
+                    "store_type": "musinsa",
+                    "content_id": "54050",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/071d6660f9d04201955f6e0424e15a2c.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54050"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "3",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54050",
+                    "name": "최대 80% 할인",
+                    "url": "https://www.musinsa.com/campaign/2025womensfestival%20/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=3",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54050"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54034",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "코드쿤스트가\n선택한 그 브랜드"
+              },
+              "subTitle": {
+                "text": "디앤드퀘스천"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/5e59ad4e7b4e4e73959db9f41b4b938f.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "코드쿤스트가\n선택한 그 브랜드",
+                  "index": "4",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i14c2",
+                  "landing_url": "https://www.musinsa.com/brand/theendquestion/products?sortCode=NEW&utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=4",
+                  "store_type": "musinsa",
+                  "content_id": "54034",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/5e59ad4e7b4e4e73959db9f41b4b938f.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54034"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brand/theendquestion/products?sortCode=NEW&utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=4",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "코드쿤스트가\n선택한 그 브랜드",
+                    "index": "4",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i14c2",
+                    "landing_url": "https://www.musinsa.com/brand/theendquestion/products?sortCode=NEW&utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=4",
+                    "store_type": "musinsa",
+                    "content_id": "54034",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/5e59ad4e7b4e4e73959db9f41b4b938f.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54034"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "4",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54034",
+                    "name": "코드쿤스트가\n선택한 그 브랜드",
+                    "url": "https://www.musinsa.com/brand/theendquestion/products?sortCode=NEW&utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=4",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54034"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54025",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "25 FW 신상\n최대 10% 할인"
+              },
+              "subTitle": {
+                "text": "미스테리어스호텔"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/900dd3031747493f9e5ad78609118e0a.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "25 FW 신상\n최대 10% 할인",
+                  "index": "5",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i14c3",
+                  "landing_url": "https://www.musinsa.com/app/plan/views/78889?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=5",
+                  "store_type": "musinsa",
+                  "content_id": "54025",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/900dd3031747493f9e5ad78609118e0a.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54025"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/app/plan/views/78889?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=5",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "25 FW 신상\n최대 10% 할인",
+                    "index": "5",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i14c3",
+                    "landing_url": "https://www.musinsa.com/app/plan/views/78889?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=5",
+                    "store_type": "musinsa",
+                    "content_id": "54025",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/900dd3031747493f9e5ad78609118e0a.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54025"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "5",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54025",
+                    "name": "25 FW 신상\n최대 10% 할인",
+                    "url": "https://www.musinsa.com/app/plan/views/78889?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=5",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54025"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54044",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "편안함 그 이상\n아우터 모음전"
+              },
+              "subTitle": {
+                "text": "디키즈"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/29f9ab14357e4a19b8d8d8b3d92add89.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "편안함 그 이상\n아우터 모음전",
+                  "index": "6",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i11c0",
+                  "landing_url": "https://www.musinsa.com/brand/dickies/plan/79437?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=6",
+                  "store_type": "musinsa",
+                  "content_id": "54044",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/29f9ab14357e4a19b8d8d8b3d92add89.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54044"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brand/dickies/plan/79437?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=6",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "편안함 그 이상\n아우터 모음전",
+                    "index": "6",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i11c0",
+                    "landing_url": "https://www.musinsa.com/brand/dickies/plan/79437?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=6",
+                    "store_type": "musinsa",
+                    "content_id": "54044",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/29f9ab14357e4a19b8d8d8b3d92add89.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54044"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "6",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54044",
+                    "name": "편안함 그 이상\n아우터 모음전",
+                    "url": "https://www.musinsa.com/brand/dickies/plan/79437?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=6",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54044"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54005",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "지금이 구매 타이밍\n최대 50% 할인"
+              },
+              "subTitle": {
+                "text": "언더아머"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/c056dd9f9bd14cefb84b56f726223e09.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "지금이 구매 타이밍\n최대 50% 할인",
+                  "index": "7",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i38c8",
+                  "landing_url": "https://www.musinsa.com/campaign/underarmour_crew/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=7",
+                  "store_type": "musinsa",
+                  "content_id": "54005",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/c056dd9f9bd14cefb84b56f726223e09.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54005"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/campaign/underarmour_crew/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=7",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "지금이 구매 타이밍\n최대 50% 할인",
+                    "index": "7",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i38c8",
+                    "landing_url": "https://www.musinsa.com/campaign/underarmour_crew/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=7",
+                    "store_type": "musinsa",
+                    "content_id": "54005",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/c056dd9f9bd14cefb84b56f726223e09.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54005"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "7",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54005",
+                    "name": "지금이 구매 타이밍\n최대 50% 할인",
+                    "url": "https://www.musinsa.com/campaign/underarmour_crew/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=7",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54005"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54021",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "리파인드 밸런스\n최대 35% 할인"
+              },
+              "subTitle": {
+                "text": "무신사 스탠다드 우먼"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/79f3b1d12a6541b2bfcbedea9c14863e.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "리파인드 밸런스\n최대 35% 할인",
+                  "index": "8",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i15c1",
+                  "landing_url": "https://www.musinsa.com/app/plan/views/78335?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=8",
+                  "store_type": "musinsa",
+                  "content_id": "54021",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/79f3b1d12a6541b2bfcbedea9c14863e.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54021"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/app/plan/views/78335?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=8",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "리파인드 밸런스\n최대 35% 할인",
+                    "index": "8",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i15c1",
+                    "landing_url": "https://www.musinsa.com/app/plan/views/78335?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=8",
+                    "store_type": "musinsa",
+                    "content_id": "54021",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/79f3b1d12a6541b2bfcbedea9c14863e.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54021"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "8",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54021",
+                    "name": "리파인드 밸런스\n최대 35% 할인",
+                    "url": "https://www.musinsa.com/app/plan/views/78335?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=8",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54021"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54000",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "25 겨울 발매\n최대 20% 할인"
+              },
+              "subTitle": {
+                "text": "일리고"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/c3dc171e983f421abda25b70b1bcce38.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "25 겨울 발매\n최대 20% 할인",
+                  "index": "9",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i15c1",
+                  "landing_url": "https://www.musinsa.com/brand/illigo/plan/79579?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=9",
+                  "store_type": "musinsa",
+                  "content_id": "54000",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/c3dc171e983f421abda25b70b1bcce38.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54000"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brand/illigo/plan/79579?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=9",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "25 겨울 발매\n최대 20% 할인",
+                    "index": "9",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i15c1",
+                    "landing_url": "https://www.musinsa.com/brand/illigo/plan/79579?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=9",
+                    "store_type": "musinsa",
+                    "content_id": "54000",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/c3dc171e983f421abda25b70b1bcce38.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54000"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "9",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54000",
+                    "name": "25 겨울 발매\n최대 20% 할인",
+                    "url": "https://www.musinsa.com/brand/illigo/plan/79579?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=9",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54000"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54041",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "친환경 소재 신발\n최대 50% 할인"
+              },
+              "subTitle": {
+                "text": "올버즈, 캠퍼 외"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/122a3f33eee445c2b0ba60796fd56c86.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "친환경 소재 신발\n최대 50% 할인",
+                  "index": "10",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i18c3",
+                  "landing_url": "https://www.musinsa.com/app/plan/views/79099?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=10",
+                  "store_type": "musinsa",
+                  "content_id": "54041",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/122a3f33eee445c2b0ba60796fd56c86.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54041"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/app/plan/views/79099?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=10",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "친환경 소재 신발\n최대 50% 할인",
+                    "index": "10",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i18c3",
+                    "landing_url": "https://www.musinsa.com/app/plan/views/79099?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=10",
+                    "store_type": "musinsa",
+                    "content_id": "54041",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/122a3f33eee445c2b0ba60796fd56c86.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54041"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "10",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54041",
+                    "name": "친환경 소재 신발\n최대 50% 할인",
+                    "url": "https://www.musinsa.com/app/plan/views/79099?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=10",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54041"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54019",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "소올이 선택한\n가을 캐주얼웨어"
+              },
+              "subTitle": {
+                "text": "파르티멘토 우먼"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/43826fb5fd834e98b53f3e4249a01b30.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "소올이 선택한\n가을 캐주얼웨어",
+                  "index": "11",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i15c1",
+                  "landing_url": "https://www.musinsa.com/content/1427842152035114281?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=11",
+                  "store_type": "musinsa",
+                  "content_id": "54019",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/43826fb5fd834e98b53f3e4249a01b30.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54019"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/content/1427842152035114281?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=11",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "소올이 선택한\n가을 캐주얼웨어",
+                    "index": "11",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i15c1",
+                    "landing_url": "https://www.musinsa.com/content/1427842152035114281?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=11",
+                    "store_type": "musinsa",
+                    "content_id": "54019",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/43826fb5fd834e98b53f3e4249a01b30.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54019"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "11",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54019",
+                    "name": "소올이 선택한\n가을 캐주얼웨어",
+                    "url": "https://www.musinsa.com/content/1427842152035114281?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=11",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54019"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54070",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "한 계절 먼저 입는\n신상품 발매"
+              },
+              "subTitle": {
+                "text": "노스페이스"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/943e73b389404068b68079ef19997e88.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "한 계절 먼저 입는\n신상품 발매",
+                  "index": "12",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i9c0",
+                  "landing_url": "https://www.musinsa.com/app/plan/views/78691?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=12",
+                  "store_type": "musinsa",
+                  "content_id": "54070",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/943e73b389404068b68079ef19997e88.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54070"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/app/plan/views/78691?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=12",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "한 계절 먼저 입는\n신상품 발매",
+                    "index": "12",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i9c0",
+                    "landing_url": "https://www.musinsa.com/app/plan/views/78691?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=12",
+                    "store_type": "musinsa",
+                    "content_id": "54070",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/943e73b389404068b68079ef19997e88.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54070"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "12",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54070",
+                    "name": "한 계절 먼저 입는\n신상품 발매",
+                    "url": "https://www.musinsa.com/app/plan/views/78691?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=12",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54070"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54012",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "패션플래닛\n최부장의 선택"
+              },
+              "subTitle": {
+                "text": "알리스"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/4d06171ed0e745b1a3ec3da30d9185db.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "패션플래닛\n최부장의 선택",
+                  "index": "13",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i9c0",
+                  "landing_url": "https://www.musinsa.com/brand/alyss/plan/79395?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=13",
+                  "store_type": "musinsa",
+                  "content_id": "54012",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/4d06171ed0e745b1a3ec3da30d9185db.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54012"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brand/alyss/plan/79395?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=13",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "패션플래닛\n최부장의 선택",
+                    "index": "13",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i9c0",
+                    "landing_url": "https://www.musinsa.com/brand/alyss/plan/79395?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=13",
+                    "store_type": "musinsa",
+                    "content_id": "54012",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/4d06171ed0e745b1a3ec3da30d9185db.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54012"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "13",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54012",
+                    "name": "패션플래닛\n최부장의 선택",
+                    "url": "https://www.musinsa.com/brand/alyss/plan/79395?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=13",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54012"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54058",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "가을에 어울리는\n인기 후드 집업"
+              },
+              "subTitle": {
+                "text": "리, 지프 외"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/a2acc1ef3c984717baf77dcb0b99c1a4.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "가을에 어울리는\n인기 후드 집업",
+                  "index": "14",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i12c2",
+                  "landing_url": "https://www.musinsa.com/category/107001002019?sortCode=POPULAR&utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=14",
+                  "store_type": "musinsa",
+                  "content_id": "54058",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/a2acc1ef3c984717baf77dcb0b99c1a4.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54058"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/category/107001002019?sortCode=POPULAR&utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=14",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "가을에 어울리는\n인기 후드 집업",
+                    "index": "14",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i12c2",
+                    "landing_url": "https://www.musinsa.com/category/107001002019?sortCode=POPULAR&utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=14",
+                    "store_type": "musinsa",
+                    "content_id": "54058",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/a2acc1ef3c984717baf77dcb0b99c1a4.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54058"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "14",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54058",
+                    "name": "가을에 어울리는\n인기 후드 집업",
+                    "url": "https://www.musinsa.com/category/107001002019?sortCode=POPULAR&utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=14",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54058"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54048",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "조이현이 선택한\n감도 높은 스타일"
+              },
+              "subTitle": {
+                "text": "미세키서울"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/25ce72187c654aed9554662e13d2e798.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "조이현이 선택한\n감도 높은 스타일",
+                  "index": "15",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i17c2",
+                  "landing_url": "https://www.musinsa.com/content/1427112033747385067?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=15",
+                  "store_type": "musinsa",
+                  "content_id": "54048",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/25ce72187c654aed9554662e13d2e798.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54048"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/content/1427112033747385067?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=15",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "조이현이 선택한\n감도 높은 스타일",
+                    "index": "15",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i17c2",
+                    "landing_url": "https://www.musinsa.com/content/1427112033747385067?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=15",
+                    "store_type": "musinsa",
+                    "content_id": "54048",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/25ce72187c654aed9554662e13d2e798.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54048"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "15",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54048",
+                    "name": "조이현이 선택한\n감도 높은 스타일",
+                    "url": "https://www.musinsa.com/content/1427112033747385067?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=15",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54048"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54061",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "가을 니트 & 셔츠\n최대 10% 할인"
+              },
+              "subTitle": {
+                "text": "리"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/9220bfc746144aa0bb24b1c52c6e0d76.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "가을 니트 & 셔츠\n최대 10% 할인",
+                  "index": "16",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i14c2",
+                  "landing_url": "https://www.musinsa.com/brand/lee/plan/79580?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=16",
+                  "store_type": "musinsa",
+                  "content_id": "54061",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/9220bfc746144aa0bb24b1c52c6e0d76.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54061"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brand/lee/plan/79580?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=16",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "가을 니트 & 셔츠\n최대 10% 할인",
+                    "index": "16",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i14c2",
+                    "landing_url": "https://www.musinsa.com/brand/lee/plan/79580?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=16",
+                    "store_type": "musinsa",
+                    "content_id": "54061",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/9220bfc746144aa0bb24b1c52c6e0d76.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54061"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "16",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54061",
+                    "name": "가을 니트 & 셔츠\n최대 10% 할인",
+                    "url": "https://www.musinsa.com/brand/lee/plan/79580?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=16",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54061"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54039",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "슈멍과 지혜의 선택\n최대 20% 쿠폰"
+              },
+              "subTitle": {
+                "text": "룩캐스트, 던스트 외"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/dfb8d82393c24ef38421983b88c5cf27.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "슈멍과 지혜의 선택\n최대 20% 쿠폰",
+                  "index": "17",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i21c5",
+                  "landing_url": "https://www.musinsa.com/campaign/2510_womens_brandfocusing?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=17",
+                  "store_type": "musinsa",
+                  "content_id": "54039",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/dfb8d82393c24ef38421983b88c5cf27.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54039"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/campaign/2510_womens_brandfocusing?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=17",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "슈멍과 지혜의 선택\n최대 20% 쿠폰",
+                    "index": "17",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i21c5",
+                    "landing_url": "https://www.musinsa.com/campaign/2510_womens_brandfocusing?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=17",
+                    "store_type": "musinsa",
+                    "content_id": "54039",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/dfb8d82393c24ef38421983b88c5cf27.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54039"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "17",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54039",
+                    "name": "슈멍과 지혜의 선택\n최대 20% 쿠폰",
+                    "url": "https://www.musinsa.com/campaign/2510_womens_brandfocusing?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=17",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54039"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "53991",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "송이송이가 추천하는\nFW 인기 아이템"
+              },
+              "subTitle": {
+                "text": "엑스톤즈"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/2bccbdfa6256412fb88f69bb03b37a26.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "송이송이가 추천하는\nFW 인기 아이템",
+                  "index": "18",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i9c0",
+                  "landing_url": "https://www.musinsa.com/brand/xtonz/plan/79286?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=18",
+                  "store_type": "musinsa",
+                  "content_id": "53991",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/2bccbdfa6256412fb88f69bb03b37a26.jpg",
+                  "content_type": "banner",
+                  "banner_id": "53991"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brand/xtonz/plan/79286?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=18",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "송이송이가 추천하는\nFW 인기 아이템",
+                    "index": "18",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i9c0",
+                    "landing_url": "https://www.musinsa.com/brand/xtonz/plan/79286?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=18",
+                    "store_type": "musinsa",
+                    "content_id": "53991",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/2bccbdfa6256412fb88f69bb03b37a26.jpg",
+                    "content_type": "banner",
+                    "banner_id": "53991"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "18",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "53991",
+                    "name": "송이송이가 추천하는\nFW 인기 아이템",
+                    "url": "https://www.musinsa.com/brand/xtonz/plan/79286?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=18",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "53991"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54023",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "오란고교사교클럽과\n함께한 협업 컬렉션"
+              },
+              "subTitle": {
+                "text": "스파오"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/0a3a6501b7ff44479cd646d53ee5c60a.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "오란고교사교클럽과\n함께한 협업 컬렉션",
+                  "index": "19",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i8c0",
+                  "landing_url": "https://www.musinsa.com/brand/spao/plan/79608?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=19",
+                  "store_type": "musinsa",
+                  "content_id": "54023",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/0a3a6501b7ff44479cd646d53ee5c60a.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54023"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brand/spao/plan/79608?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=19",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "오란고교사교클럽과\n함께한 협업 컬렉션",
+                    "index": "19",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i8c0",
+                    "landing_url": "https://www.musinsa.com/brand/spao/plan/79608?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=19",
+                    "store_type": "musinsa",
+                    "content_id": "54023",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/0a3a6501b7ff44479cd646d53ee5c60a.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54023"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "19",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54023",
+                    "name": "오란고교사교클럽과\n함께한 협업 컬렉션",
+                    "url": "https://www.musinsa.com/brand/spao/plan/79608?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=19",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54023"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54055",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "25 FW 5차\n최대 20% 쿠폰"
+              },
+              "subTitle": {
+                "text": "어반드레스"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/b0c2ead8da524c1a8f896d8f626db623.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "25 FW 5차\n최대 20% 쿠폰",
+                  "index": "20",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i19c2",
+                  "landing_url": "https://www.musinsa.com/brand/avan/plan/79265?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=20",
+                  "store_type": "musinsa",
+                  "content_id": "54055",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/b0c2ead8da524c1a8f896d8f626db623.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54055"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brand/avan/plan/79265?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=20",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "25 FW 5차\n최대 20% 쿠폰",
+                    "index": "20",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i19c2",
+                    "landing_url": "https://www.musinsa.com/brand/avan/plan/79265?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=20",
+                    "store_type": "musinsa",
+                    "content_id": "54055",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/b0c2ead8da524c1a8f896d8f626db623.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54055"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "20",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54055",
+                    "name": "25 FW 5차\n최대 20% 쿠폰",
+                    "url": "https://www.musinsa.com/brand/avan/plan/79265?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=20",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54055"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54029",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "아울렛 인기\n겨울 코디 아이템"
+              },
+              "subTitle": {
+                "text": "우먼즈 페스티벌"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/51fc6b8995304bb9b9f2f68f51c5712d.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "아울렛 인기\n겨울 코디 아이템",
+                  "index": "21",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i21c3",
+                  "landing_url": "https://www.musinsa.com/campaign/2025womensfestival%20/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=21#outlet",
+                  "store_type": "musinsa",
+                  "content_id": "54029",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/51fc6b8995304bb9b9f2f68f51c5712d.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54029"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/campaign/2025womensfestival%20/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=21#outlet",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "아울렛 인기\n겨울 코디 아이템",
+                    "index": "21",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i21c3",
+                    "landing_url": "https://www.musinsa.com/campaign/2025womensfestival%20/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=21#outlet",
+                    "store_type": "musinsa",
+                    "content_id": "54029",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/51fc6b8995304bb9b9f2f68f51c5712d.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54029"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "21",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54029",
+                    "name": "아울렛 인기\n겨울 코디 아이템",
+                    "url": "https://www.musinsa.com/campaign/2025womensfestival%20/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=21#outlet",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54029"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54068",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "가을맞이 특별전\n최대 40% 할인"
+              },
+              "subTitle": {
+                "text": "아캄"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/5aa4601a94c749ec893d8e6c9bc9c3bc.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "가을맞이 특별전\n최대 40% 할인",
+                  "index": "22",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i13c1",
+                  "landing_url": "https://www.musinsa.com/brand/aakam/plan/79513?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=22",
+                  "store_type": "musinsa",
+                  "content_id": "54068",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/5aa4601a94c749ec893d8e6c9bc9c3bc.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54068"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brand/aakam/plan/79513?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=22",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "가을맞이 특별전\n최대 40% 할인",
+                    "index": "22",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i13c1",
+                    "landing_url": "https://www.musinsa.com/brand/aakam/plan/79513?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=22",
+                    "store_type": "musinsa",
+                    "content_id": "54068",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/5aa4601a94c749ec893d8e6c9bc9c3bc.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54068"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "22",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54068",
+                    "name": "가을맞이 특별전\n최대 40% 할인",
+                    "url": "https://www.musinsa.com/brand/aakam/plan/79513?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=22",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54068"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54006",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "지금이 구매 타이밍\n최대 50% 할인"
+              },
+              "subTitle": {
+                "text": "언더아머"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/fe175a2415734f378e139ebf49490241.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "지금이 구매 타이밍\n최대 50% 할인",
+                  "index": "23",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i18c1",
+                  "landing_url": "https://www.musinsa.com/campaign/underarmour_crew/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=23",
+                  "store_type": "musinsa",
+                  "content_id": "54006",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/fe175a2415734f378e139ebf49490241.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54006"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/campaign/underarmour_crew/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=23",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "지금이 구매 타이밍\n최대 50% 할인",
+                    "index": "23",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i18c1",
+                    "landing_url": "https://www.musinsa.com/campaign/underarmour_crew/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=23",
+                    "store_type": "musinsa",
+                    "content_id": "54006",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/fe175a2415734f378e139ebf49490241.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54006"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "23",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54006",
+                    "name": "지금이 구매 타이밍\n최대 50% 할인",
+                    "url": "https://www.musinsa.com/campaign/underarmour_crew/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=23",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54006"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54002",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "25 FW 2차\n최대 15% 할인"
+              },
+              "subTitle": {
+                "text": "루에브르"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/2b493157e50d4af086b7fa0b480885c3.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "25 FW 2차\n최대 15% 할인",
+                  "index": "24",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i13c1",
+                  "landing_url": "https://www.musinsa.com/brand/loeuvre/plan/79530?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=24",
+                  "store_type": "musinsa",
+                  "content_id": "54002",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/2b493157e50d4af086b7fa0b480885c3.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54002"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brand/loeuvre/plan/79530?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=24",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "25 FW 2차\n최대 15% 할인",
+                    "index": "24",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i13c1",
+                    "landing_url": "https://www.musinsa.com/brand/loeuvre/plan/79530?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=24",
+                    "store_type": "musinsa",
+                    "content_id": "54002",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/2b493157e50d4af086b7fa0b480885c3.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54002"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "24",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54002",
+                    "name": "25 FW 2차\n최대 15% 할인",
+                    "url": "https://www.musinsa.com/brand/loeuvre/plan/79530?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=24",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54002"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54051",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "가을에 어울리는\n럭셔리 잡화 베스트"
+              },
+              "subTitle": {
+                "text": "생로랑, 발렌시아가 외"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/f05f9180fb3144a4846a8ed2f82a8a3e.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "가을에 어울리는\n럭셔리 잡화 베스트",
+                  "index": "25",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i18c1",
+                  "landing_url": "https://www.musinsa.com/app/plan/views/79284?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=25",
+                  "store_type": "musinsa",
+                  "content_id": "54051",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/f05f9180fb3144a4846a8ed2f82a8a3e.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54051"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/app/plan/views/79284?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=25",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "가을에 어울리는\n럭셔리 잡화 베스트",
+                    "index": "25",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i18c1",
+                    "landing_url": "https://www.musinsa.com/app/plan/views/79284?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=25",
+                    "store_type": "musinsa",
+                    "content_id": "54051",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/f05f9180fb3144a4846a8ed2f82a8a3e.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54051"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "25",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54051",
+                    "name": "가을에 어울리는\n럭셔리 잡화 베스트",
+                    "url": "https://www.musinsa.com/app/plan/views/79284?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=25",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54051"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54063",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "브랜드위크 혜택\n최대 20% 쿠폰"
+              },
+              "subTitle": {
+                "text": "코드그라피"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/35c90fbe705c464a9c7fb07e8f710103.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "브랜드위크 혜택\n최대 20% 쿠폰",
+                  "index": "26",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i9c0",
+                  "landing_url": "https://www.musinsa.com/brands/codegraphy/plan/79684?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=26",
+                  "store_type": "musinsa",
+                  "content_id": "54063",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/35c90fbe705c464a9c7fb07e8f710103.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54063"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brands/codegraphy/plan/79684?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=26",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "브랜드위크 혜택\n최대 20% 쿠폰",
+                    "index": "26",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i9c0",
+                    "landing_url": "https://www.musinsa.com/brands/codegraphy/plan/79684?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=26",
+                    "store_type": "musinsa",
+                    "content_id": "54063",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/35c90fbe705c464a9c7fb07e8f710103.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54063"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "26",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54063",
+                    "name": "브랜드위크 혜택\n최대 20% 쿠폰",
+                    "url": "https://www.musinsa.com/brands/codegraphy/plan/79684?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=26",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54063"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54026",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "애프터 연휴 빅세일\n최대 55% 할인"
+              },
+              "subTitle": {
+                "text": "클리오, 페리페라 외"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/3fd0419ae60147be8812998a1640c5e3.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "애프터 연휴 빅세일\n최대 55% 할인",
+                  "index": "27",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i10c0",
+                  "landing_url": "https://www.musinsa.com/app/plan/views/66271?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=27",
+                  "store_type": "musinsa",
+                  "content_id": "54026",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/3fd0419ae60147be8812998a1640c5e3.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54026"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/app/plan/views/66271?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=27",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "애프터 연휴 빅세일\n최대 55% 할인",
+                    "index": "27",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i10c0",
+                    "landing_url": "https://www.musinsa.com/app/plan/views/66271?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=27",
+                    "store_type": "musinsa",
+                    "content_id": "54026",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/3fd0419ae60147be8812998a1640c5e3.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54026"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "27",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54026",
+                    "name": "애프터 연휴 빅세일\n최대 55% 할인",
+                    "url": "https://www.musinsa.com/app/plan/views/66271?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=27",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54026"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54038",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "서강준이 선택한 룩\n최대 20% 할인"
+              },
+              "subTitle": {
+                "text": "드로우핏"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/bb2d370d30c04362a894a5a2651a7514.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "서강준이 선택한 룩\n최대 20% 할인",
+                  "index": "28",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i11c0",
+                  "landing_url": "https://www.musinsa.com/brand/drawfit/plan/79601?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=28",
+                  "store_type": "musinsa",
+                  "content_id": "54038",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/bb2d370d30c04362a894a5a2651a7514.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54038"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brand/drawfit/plan/79601?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=28",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "서강준이 선택한 룩\n최대 20% 할인",
+                    "index": "28",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i11c0",
+                    "landing_url": "https://www.musinsa.com/brand/drawfit/plan/79601?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=28",
+                    "store_type": "musinsa",
+                    "content_id": "54038",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/bb2d370d30c04362a894a5a2651a7514.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54038"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "28",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54038",
+                    "name": "서강준이 선택한 룩\n최대 20% 할인",
+                    "url": "https://www.musinsa.com/brand/drawfit/plan/79601?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=28",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54038"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54009",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "요즘 날씨에 제격인\n클래식 부츠"
+              },
+              "subTitle": {
+                "text": "레드윙"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/bef75c54db5647a8b475a0b910c1f574.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "요즘 날씨에 제격인\n클래식 부츠",
+                  "index": "29",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i14c1",
+                  "landing_url": "https://www.musinsa.com/brand/redwing/plan/79405?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=29",
+                  "store_type": "musinsa",
+                  "content_id": "54009",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/bef75c54db5647a8b475a0b910c1f574.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54009"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/brand/redwing/plan/79405?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=29",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "요즘 날씨에 제격인\n클래식 부츠",
+                    "index": "29",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i14c1",
+                    "landing_url": "https://www.musinsa.com/brand/redwing/plan/79405?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=29",
+                    "store_type": "musinsa",
+                    "content_id": "54009",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/bef75c54db5647a8b475a0b910c1f574.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54009"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "29",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54009",
+                    "name": "요즘 날씨에 제격인\n클래식 부츠",
+                    "url": "https://www.musinsa.com/brand/redwing/plan/79405?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=29",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54009"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54047",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "브랜드위크\n최대 80% 할인"
+              },
+              "subTitle": {
+                "text": "위캔더스, 시그니처 외"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/aed0c46bc2064cefa56183dd05263958.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "브랜드위크\n최대 80% 할인",
+                  "index": "30",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i19c0",
+                  "landing_url": "https://www.musinsa.com/campaign/2510_04_brandweek?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=30",
+                  "store_type": "musinsa",
+                  "content_id": "54047",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/aed0c46bc2064cefa56183dd05263958.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54047"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/campaign/2510_04_brandweek?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=30",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "브랜드위크\n최대 80% 할인",
+                    "index": "30",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i19c0",
+                    "landing_url": "https://www.musinsa.com/campaign/2510_04_brandweek?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=30",
+                    "store_type": "musinsa",
+                    "content_id": "54047",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/aed0c46bc2064cefa56183dd05263958.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54047"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "30",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54047",
+                    "name": "브랜드위크\n최대 80% 할인",
+                    "url": "https://www.musinsa.com/campaign/2510_04_brandweek?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=30",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54047"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "53996",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "헤리티지의 독창적인\n재해석"
+              },
+              "subTitle": {
+                "text": "스펙테이터, 올리브드랩서비스"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/34f5853a73744d2db2905fdfafaf6c36.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "헤리티지의 독창적인\n재해석",
+                  "index": "31",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i11c0",
+                  "landing_url": "https://www.musinsa.com/content/1427873174229672748?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=31",
+                  "store_type": "musinsa",
+                  "content_id": "53996",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/34f5853a73744d2db2905fdfafaf6c36.jpg",
+                  "content_type": "banner",
+                  "banner_id": "53996"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/content/1427873174229672748?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=31",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "헤리티지의 독창적인\n재해석",
+                    "index": "31",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i11c0",
+                    "landing_url": "https://www.musinsa.com/content/1427873174229672748?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=31",
+                    "store_type": "musinsa",
+                    "content_id": "53996",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/34f5853a73744d2db2905fdfafaf6c36.jpg",
+                    "content_type": "banner",
+                    "banner_id": "53996"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "31",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "53996",
+                    "name": "헤리티지의 독창적인\n재해석",
+                    "url": "https://www.musinsa.com/content/1427873174229672748?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=31",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "53996"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54054",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "새롭게 피어나는\n브랜드 모음"
+              },
+              "subTitle": {
+                "text": "페이퍼보이, 랜덤오프 외"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/e2f908bcd3c64c89b0e12201fdc4f952.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "새롭게 피어나는\n브랜드 모음",
+                  "index": "32",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i22c3",
+                  "landing_url": "https://www.musinsa.com/campaign/topsbloom_brand?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=32",
+                  "store_type": "musinsa",
+                  "content_id": "54054",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/e2f908bcd3c64c89b0e12201fdc4f952.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54054"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/campaign/topsbloom_brand?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=32",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "새롭게 피어나는\n브랜드 모음",
+                    "index": "32",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i22c3",
+                    "landing_url": "https://www.musinsa.com/campaign/topsbloom_brand?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=32",
+                    "store_type": "musinsa",
+                    "content_id": "54054",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/e2f908bcd3c64c89b0e12201fdc4f952.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54054"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "32",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54054",
+                    "name": "새롭게 피어나는\n브랜드 모음",
+                    "url": "https://www.musinsa.com/campaign/topsbloom_brand?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=32",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54054"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54073",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "아웃도어의 계절\n인기 아우터 모음"
+              },
+              "subTitle": {
+                "text": "노스페이스, 컬럼비아 외"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/0cc5637f5e4a4758b3f32c81a2e10f94.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "아웃도어의 계절\n인기 아우터 모음",
+                  "index": "33",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i11c0",
+                  "landing_url": "https://www.musinsa.com/campaign/outdoor_player/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=33",
+                  "store_type": "musinsa",
+                  "content_id": "54073",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/0cc5637f5e4a4758b3f32c81a2e10f94.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54073"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/campaign/outdoor_player/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=33",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "아웃도어의 계절\n인기 아우터 모음",
+                    "index": "33",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i11c0",
+                    "landing_url": "https://www.musinsa.com/campaign/outdoor_player/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=33",
+                    "store_type": "musinsa",
+                    "content_id": "54073",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/0cc5637f5e4a4758b3f32c81a2e10f94.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54073"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "33",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54073",
+                    "name": "아웃도어의 계절\n인기 아우터 모음",
+                    "url": "https://www.musinsa.com/campaign/outdoor_player/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=33",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54073"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "54040",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "시티라이프 컬렉션\n신상품 발매"
+              },
+              "subTitle": {
+                "text": "엠엘비"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/9048582380b94c0baaf1990ecc8d9071.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "시티라이프 컬렉션\n신상품 발매",
+                  "index": "34",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i16c1",
+                  "landing_url": "https://www.musinsa.com/app/plan/views/79449?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=34",
+                  "store_type": "musinsa",
+                  "content_id": "54040",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/9048582380b94c0baaf1990ecc8d9071.jpg",
+                  "content_type": "banner",
+                  "banner_id": "54040"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/app/plan/views/79449?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=34",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "시티라이프 컬렉션\n신상품 발매",
+                    "index": "34",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i16c1",
+                    "landing_url": "https://www.musinsa.com/app/plan/views/79449?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=34",
+                    "store_type": "musinsa",
+                    "content_id": "54040",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/9048582380b94c0baaf1990ecc8d9071.jpg",
+                    "content_type": "banner",
+                    "banner_id": "54040"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "34",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "54040",
+                    "name": "시티라이프 컬렉션\n신상품 발매",
+                    "url": "https://www.musinsa.com/app/plan/views/79449?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=34",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "54040"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "53992",
+            "type": "BANNER_FULL",
+            "info": {
+              "title": {
+                "text": "오직 단 하루\n브랜드 최대 혜택"
+              },
+              "subTitle": {
+                "text": "푸마, 킨치"
+              }
+            },
+            "image": {
+              "url": "https://image.msscdn.net/display/images/2025/10/20/bcc6bc79cacb47fabc29624abf231c81.jpg"
+            },
+            "impressionEventLog": {
+              "ga4": {
+                "name": "impression_content",
+                "payload": {
+                  "page_id": "/main/musinsa/recommend",
+                  "section_name": "main_display_big_banner",
+                  "section_index": "1",
+                  "section_title": "오직 단 하루\n브랜드 최대 혜택",
+                  "index": "35",
+                  "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                  "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                  "ab_props": "T:mab#i29c1",
+                  "landing_url": "https://www.musinsa.com/campaign/shoes_festival25fw/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=35",
+                  "store_type": "musinsa",
+                  "content_id": "53992",
+                  "content_name": "https://image.msscdn.net/display/images/2025/10/20/bcc6bc79cacb47fabc29624abf231c81.jpg",
+                  "content_type": "banner",
+                  "banner_id": "53992"
+                }
+              }
+            },
+            "onClick": {
+              "url": "https://www.musinsa.com/campaign/shoes_festival25fw/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=35",
+              "eventLog": {
+                "ga4": {
+                  "name": "click_content",
+                  "payload": {
+                    "page_id": "/main/musinsa/recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "section_title": "오직 단 하루\n브랜드 최대 혜택",
+                    "index": "35",
+                    "ds_uri": "/api2/targeting/v1/banners/big?requestDate=202510202132&globalGender=A&limit=50&store=musinsa&page=recommend",
+                    "ab_bucket": "promoted-default;personalized-big-musinsa-realtime-deepfm-online",
+                    "ab_props": "T:mab#i29c1",
+                    "landing_url": "https://www.musinsa.com/campaign/shoes_festival25fw/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=35",
+                    "store_type": "musinsa",
+                    "content_id": "53992",
+                    "content_name": "https://image.msscdn.net/display/images/2025/10/20/bcc6bc79cacb47fabc29624abf231c81.jpg",
+                    "content_type": "banner",
+                    "banner_id": "53992"
+                  }
+                },
+                "amplitude": {
+                  "name": "click_top_banner",
+                  "payload": {
+                    "from": "screen_main_musinsa_recommend",
+                    "section_name": "main_display_big_banner",
+                    "section_index": "1",
+                    "index": "35",
+                    "type": "screen",
+                    "gender_filter": "A",
+                    "button_name": "53992",
+                    "name": "오직 단 하루\n브랜드 최대 혜택",
+                    "url": "https://www.musinsa.com/campaign/shoes_festival25fw/0?utm_source=/main/musinsa/recommend&utm_medium=main_display_big_banner&utm_campaign=35",
+                    "spc_code": "musinsa",
+                    "ab_props": "Y",
+                    "content_id": "53992"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "result": "SUCCESS",
+    "errorCode": "",
+    "message": ""
+  },
+  "link": {
+    "next": "https://api.musinsa.com/api2/hm/web/v5/pans/recommend?storeCode=musinsa&gf=A&page=1&size=10&index=14&scenarioIndex=8"
+  }
+}
